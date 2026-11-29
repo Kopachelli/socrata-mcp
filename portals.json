@@ -1,0 +1,354 @@
+{
+ "act": {
+  "d": "www.data.act.gov.au",
+  "t": "socrata"
+ },
+ "auburn": {
+  "d": "data.auburnwa.gov",
+  "t": "socrata"
+ },
+ "austin": {
+  "d": "data.austintexas.gov",
+  "t": "socrata"
+ },
+ "batonrouge": {
+  "d": "data.brla.gov",
+  "t": "socrata"
+ },
+ "bayareametro": {
+  "d": "data.bayareametro.gov",
+  "t": "socrata"
+ },
+ "bloomington": {
+  "d": "data.bloomington.in.gov",
+  "t": "socrata"
+ },
+ "bridgeport": {
+  "d": "bridgeportct.data.socrata.com",
+  "t": "socrata"
+ },
+ "calgary": {
+  "d": "data.calgary.ca",
+  "t": "socrata"
+ },
+ "cambridge": {
+  "d": "data.cambridgema.gov",
+  "t": "socrata"
+ },
+ "catalog": {
+  "d": "api.us.socrata.com",
+  "t": "socrata"
+ },
+ "cdc": {
+  "d": "data.cdc.gov",
+  "t": "socrata"
+ },
+ "chicago": {
+  "d": "data.cityofchicago.org",
+  "t": "socrata"
+ },
+ "cincinnati": {
+  "d": "data.cincinnati-oh.gov",
+  "t": "socrata"
+ },
+ "clatsop": {
+  "d": "clatsop.data.socrata.com",
+  "t": "socrata"
+ },
+ "collegestation": {
+  "d": "data.cstx.gov",
+  "t": "socrata"
+ },
+ "colombia": {
+  "d": "datos.gov.co",
+  "t": "socrata"
+ },
+ "colorado": {
+  "d": "data.colorado.gov",
+  "t": "socrata"
+ },
+ "coloradosprings": {
+  "d": "data.coloradosprings.gov",
+  "t": "socrata"
+ },
+ "coloradospringspd": {
+  "d": "policedata.coloradosprings.gov",
+  "t": "socrata"
+ },
+ "cookcounty": {
+  "d": "cookcounty.data.socrata.com",
+  "t": "socrata"
+ },
+ "corona": {
+  "d": "corstat.coronaca.gov",
+  "t": "socrata"
+ },
+ "ct": {
+  "d": "data.ct.gov",
+  "t": "socrata"
+ },
+ "dallas": {
+  "d": "www.dallasopendata.com",
+  "t": "socrata"
+ },
+ "delaware": {
+  "d": "data.delaware.gov",
+  "t": "socrata"
+ },
+ "dot": {
+  "d": "datahub.transportation.gov",
+  "t": "socrata"
+ },
+ "edmonton": {
+  "d": "data.edmonton.ca",
+  "t": "socrata"
+ },
+ "erieco": {
+  "d": "erieco.data.socrata.com",
+  "t": "socrata"
+ },
+ "everett": {
+  "d": "data.everettwa.gov",
+  "t": "socrata"
+ },
+ "fortlauderdale": {
+  "d": "fortlauderdale.data.socrata.com",
+  "t": "socrata"
+ },
+ "framingham": {
+  "d": "data.framinghamma.gov",
+  "t": "socrata"
+ },
+ "fultoncounty": {
+  "d": "data.fultoncountyga.gov",
+  "t": "socrata"
+ },
+ "gainesville": {
+  "d": "data.cityofgainesville.org",
+  "t": "socrata"
+ },
+ "harrisonms": {
+  "d": "data.mmcp.ms.gov",
+  "t": "socrata"
+ },
+ "honolulu": {
+  "d": "data.honolulu.gov",
+  "t": "socrata"
+ },
+ "howardcounty": {
+  "d": "opendata.howardcountymd.gov",
+  "t": "socrata"
+ },
+ "illinois": {
+  "d": "illinois-edp.data.socrata.com",
+  "t": "socrata"
+ },
+ "janesville": {
+  "d": "janesville.data.socrata.com",
+  "t": "socrata"
+ },
+ "kcmo": {
+  "d": "data.kcmo.org",
+  "t": "socrata"
+ },
+ "kingcounty": {
+  "d": "data.kingcounty.gov",
+  "t": "socrata"
+ },
+ "la": {
+  "d": "data.lacity.org",
+  "t": "socrata"
+ },
+ "lacontroller": {
+  "d": "controllerdata.lacity.org",
+  "t": "socrata"
+ },
+ "marin": {
+  "d": "data.marincounty.gov",
+  "t": "socrata"
+ },
+ "massachusetts": {
+  "d": "educationtocareer.data.mass.gov",
+  "t": "socrata"
+ },
+ "mesa": {
+  "d": "data.mesaaz.gov",
+  "t": "socrata"
+ },
+ "michigan": {
+  "d": "data.michigan.gov",
+  "t": "socrata"
+ },
+ "missouri": {
+  "d": "data.mo.gov",
+  "t": "socrata"
+ },
+ "modesto": {
+  "d": "data.modestogov.com",
+  "t": "socrata"
+ },
+ "montgomerymd": {
+  "d": "data.montgomerycountymd.gov",
+  "t": "socrata"
+ },
+ "montgomeryschools": {
+  "d": "data.montgomeryschoolsmd.org",
+  "t": "socrata"
+ },
+ "napa": {
+  "d": "data.napacounty.gov",
+  "t": "socrata"
+ },
+ "newbrunswick": {
+  "d": "gnb.socrata.com",
+  "t": "socrata"
+ },
+ "newyork": {
+  "d": "data.ny.gov",
+  "t": "socrata"
+ },
+ "nj": {
+  "d": "data.nj.gov",
+  "t": "socrata"
+ },
+ "nola": {
+  "d": "data.nola.gov",
+  "t": "socrata"
+ },
+ "norfolk": {
+  "d": "data.norfolk.gov",
+  "t": "socrata"
+ },
+ "novascotia": {
+  "d": "data.novascotia.ca",
+  "t": "socrata"
+ },
+ "nyc": {
+  "d": "data.cityofnewyork.us",
+  "t": "socrata"
+ },
+ "nyhealth": {
+  "d": "health.data.ny.gov",
+  "t": "socrata"
+ },
+ "nystate": {
+  "d": "data.ny.gov",
+  "t": "socrata"
+ },
+ "oakland": {
+  "d": "data.oaklandca.gov",
+  "t": "socrata"
+ },
+ "oregon": {
+  "d": "data.oregon.gov",
+  "t": "socrata"
+ },
+ "orlando": {
+  "d": "data.cityoforlando.net",
+  "t": "socrata"
+ },
+ "pa": {
+  "d": "data.pa.gov",
+  "t": "socrata"
+ },
+ "pittsburgh": {
+  "d": "fiscalfocus.pittsburghpa.gov",
+  "t": "socrata"
+ },
+ "plano": {
+  "d": "dashboard.plano.gov",
+  "t": "socrata"
+ },
+ "princegeorges": {
+  "d": "data.princegeorgescountymd.gov",
+  "t": "socrata"
+ },
+ "providence": {
+  "d": "data.providenceri.gov",
+  "t": "socrata"
+ },
+ "ramseycounty": {
+  "d": "data.ramseycountymn.gov",
+  "t": "socrata"
+ },
+ "reading": {
+  "d": "data.readingpa.gov",
+  "t": "socrata"
+ },
+ "richmond": {
+  "d": "data.richmondgov.com",
+  "t": "socrata"
+ },
+ "riverside": {
+  "d": "data.countyofriverside.us",
+  "t": "socrata"
+ },
+ "roseville": {
+  "d": "data.roseville.ca.us",
+  "t": "socrata"
+ },
+ "sanmateo": {
+  "d": "data.smcgov.org",
+  "t": "socrata"
+ },
+ "santaclaracounty": {
+  "d": "data.sccgov.org",
+  "t": "socrata"
+ },
+ "seattle": {
+  "d": "data.seattle.gov",
+  "t": "socrata"
+ },
+ "seattlecos": {
+  "d": "cos-data.seattle.gov",
+  "t": "socrata"
+ },
+ "sf": {
+  "d": "data.sf.gov",
+  "t": "socrata"
+ },
+ "somerville": {
+  "d": "data.somervillema.gov",
+  "t": "socrata"
+ },
+ "sonoma": {
+  "d": "data.sonomacounty.ca.gov",
+  "t": "socrata"
+ },
+ "texas": {
+  "d": "data.texas.gov",
+  "t": "socrata"
+ },
+ "thedatazone": {
+  "d": "www.thedatazone.ca",
+  "t": "socrata"
+ },
+ "tompkins": {
+  "d": "data.tompsc.com",
+  "t": "socrata"
+ },
+ "transparentrichmond": {
+  "d": "www.transparentrichmond.org",
+  "t": "socrata"
+ },
+ "vahub": {
+  "d": "www.datahub.va.gov",
+  "t": "socrata"
+ },
+ "vermont": {
+  "d": "data.vermont.gov",
+  "t": "socrata"
+ },
+ "wa": {
+  "d": "data.wa.gov",
+  "t": "socrata"
+ },
+ "weho": {
+  "d": "data.weho.org",
+  "t": "socrata"
+ },
+ "winnipeg": {
+  "d": "data.winnipeg.ca",
+  "t": "socrata"
+ }
+}
