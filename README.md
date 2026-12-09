@@ -1,5 +1,8 @@
 # socrata-mcp
 
+[![socrata MCP server](https://mcprush.com/badge/kopachelli-socrata-mcp/card.svg)](https://mcprush.com/to/kopachelli-socrata-mcp?ref=badge)
+[![npm](https://img.shields.io/npm/v/socrata-mcp)](https://www.npmjs.com/package/socrata-mcp)
+
 Free MCP server for **Socrata open-data portals** — the `.gov` data platforms that publish 311 service requests, crime statistics, city budgets, building permits, business licenses, and thousands more datasets.
 
 88 portals covered, including Chicago, New York, Austin, Calgary, CDC, and many more. All upstream APIs are free and keyless — **no accounts, no API keys, no payments**.
@@ -48,3 +51,8 @@ Portal names are forgiving — `"chicago"`, `"Chicago"`, or the full domain `dat
 - Always pass a `limit` on `socrata_query` — Socrata truncates large result sets and unbounded queries can time out.
 - Dataset ids look like `ijzp-q8t2` — get them from `socrata_catalog_search` or `socrata_list_datasets`, not by guessing.
 - This server talks to the public SODA API directly. A paid curated fleet with x402 payments exists separately (see `x402-mcp`) for callers who want hosted, cached endpoints.
+
+## Also on the marketplaces
+
+- **mcprush**: [socrata-mcp](https://mcprush.com/kopachelli/socrata-mcp) — hosted and reviewed listing
+- Companion skills: **SODA Query Cheatsheet** (free) and **ArcGIS Open Data Portals API** on [Agensi](https://agensi.io) — search "Kopachelli"
