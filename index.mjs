@@ -74,6 +74,12 @@ server.registerTool(
   {
     description:
       "List the 88 Socrata open-data portals covered by this server (city, county, state .gov domains publishing 311, crime, budgets, permits, licenses and more).",
+    annotations: {
+      readOnlyHint: true,
+      destructiveHint: false,
+      idempotentHint: true,
+      openWorldHint: true,
+    },
     inputSchema: {},
   },
   async () => {
@@ -87,6 +93,12 @@ server.registerTool(
   {
     description:
       "Search Socrata datasets by keyword across one or more portals, or across all of Socrata. Returns dataset ids, names, descriptions and portal domains — use the results with socrata_query.",
+    annotations: {
+      readOnlyHint: true,
+      destructiveHint: false,
+      idempotentHint: true,
+      openWorldHint: true,
+    },
     inputSchema: {
       q: z.string().describe("Search keywords, e.g. '311 requests', 'building permits', 'crime'"),
       domains: z
@@ -121,6 +133,12 @@ server.registerTool(
   {
     description:
       "List datasets published by one Socrata portal (paginated). Use to discover what data a city/county publishes before querying it.",
+    annotations: {
+      readOnlyHint: true,
+      destructiveHint: false,
+      idempotentHint: true,
+      openWorldHint: true,
+    },
     inputSchema: {
       portal: z.string().describe("Portal name (e.g. 'chicago') or domain (e.g. data.cityofchicago.org)"),
       limit: z.number().int().min(1).max(1000).optional().describe("Max results (default 100)"),
@@ -156,6 +174,12 @@ server.registerTool(
   {
     description:
       "Get metadata for one Socrata dataset: column names/types/descriptions, row counts and update frequency. Call this before socrata_query to learn the schema.",
+    annotations: {
+      readOnlyHint: true,
+      destructiveHint: false,
+      idempotentHint: true,
+      openWorldHint: true,
+    },
     inputSchema: {
       portal: z.string().describe("Portal name or domain"),
       dataset: z.string().describe("Dataset id (e.g. 'ijzp-q8t2' for Chicago crimes)"),
@@ -191,6 +215,12 @@ server.registerTool(
   {
     description:
       "Run a SoQL query against a Socrata dataset. Returns JSON rows. Supports $select, $where, $order, $limit, $offset, $q (full-text). Always set a $limit — unbounded queries on large datasets will be truncated or time out.",
+    annotations: {
+      readOnlyHint: true,
+      destructiveHint: false,
+      idempotentHint: true,
+      openWorldHint: true,
+    },
     inputSchema: {
       portal: z.string().describe("Portal name or domain"),
       dataset: z.string().describe("Dataset id (e.g. 'ijzp-q8t2')"),
