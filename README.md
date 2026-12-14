@@ -3,6 +3,7 @@
 [![socrata MCP server](https://mcprush.com/badge/kopachelli-socrata-mcp/card.svg)](https://mcprush.com/to/kopachelli-socrata-mcp?ref=badge)
 [![npm](https://img.shields.io/npm/v/socrata-mcp)](https://www.npmjs.com/package/socrata-mcp)
 [![Glama](https://glama.ai/mcp/servers/Kopachelli/socrata-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Kopachelli/socrata-mcp)
+[![M8ven Score](https://m8ven.ai/badge/mcp/kopachelli-socrata-mcp-2x7p66?v=ba42a9d1d81d083b996ed31e5f018319)](https://m8ven.ai/mcp/kopachelli-socrata-mcp-2x7p66?s=readme)
 
 Free MCP server for **Socrata open-data portals** — the `.gov` data platforms that publish 311 service requests, crime statistics, city budgets, building permits, business licenses, and thousands more datasets.
 
