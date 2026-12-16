@@ -1,5 +1,7 @@
 # socrata-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kopachelli-socrata-mcp-fd2c4a58/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kopachelli-socrata-mcp-fd2c4a58)
+
 [![socrata MCP server](https://mcprush.com/badge/kopachelli-socrata-mcp/card.svg)](https://mcprush.com/to/kopachelli-socrata-mcp?ref=badge)
 [![npm](https://img.shields.io/npm/v/socrata-mcp)](https://www.npmjs.com/package/socrata-mcp)
 [![Glama](https://glama.ai/mcp/servers/Kopachelli/socrata-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Kopachelli/socrata-mcp)
