@@ -1,6 +1,6 @@
 {
   "name": "socrata-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "mcpName": "io.github.Kopachelli/socrata-mcp",
   "description": "Free MCP server for Socrata open-data portals: search and query 88 city/county/state .gov datasets (311 requests, crime, budgets, permits, licenses) via the SODA API. No API keys, no accounts, no payments.",
   "type": "module",
